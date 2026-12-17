@@ -1,0 +1,12 @@
+*.mp4
+*.mov
+*.mkv
+.DS_Store
+__pycache__/
+.ocr/
+cache/
+retry/
+output/
+scan
+*.log
+*.part
